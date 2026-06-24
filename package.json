@@ -1,0 +1,52 @@
+{
+  "name": "keep-last-commit-message",
+  "displayName": "Keep Last Commit Message",
+  "description": "Keeps the last VS Code Source Control commit message available for reuse in the current workspace.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "SCM Providers"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "files": [
+    "out/**/*",
+    "README.md",
+    "package.json"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Keep Last Commit Message",
+      "properties": {
+        "keepLastCommitMessage.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable automatic capture and restore of the last commit message for the current workspace."
+        },
+        "keepLastCommitMessage.restoreOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "Restore the saved commit message when VS Code opens and Git repositories become available."
+        },
+        "keepLastCommitMessage.restoreAfterCommit": {
+          "type": "boolean",
+          "default": true,
+          "description": "Restore the saved commit message after a normal Source Control commit when the input becomes empty."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.5.4"
+  }
+}
