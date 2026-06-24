@@ -2,7 +2,7 @@
   "name": "keep-last-commit-message",
   "displayName": "Keep Last Commit Message",
   "description": "Keeps the last VS Code Source Control commit message available for reuse in the current workspace.",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "license": "WTFPL",
   "repository": {
     "type": "git",

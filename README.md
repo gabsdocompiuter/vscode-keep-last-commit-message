@@ -16,6 +16,28 @@
 - `keepLastCommitMessage.restoreOnStartup`
 - `keepLastCommitMessage.restoreAfterCommit`
 
+## Package and share a VSIX
+
+This project can be packaged as a `.vsix` file and shared directly without publishing to the VS Code Marketplace.
+
+1. Install `vsce`:
+   `npm install -g @vscode/vsce`
+2. Build the extension:
+   `npm run compile`
+3. Generate the package:
+   `vsce package`
+4. Share the generated `.vsix` file.
+
+Reference: [VS Code docs - Packaging Extensions](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#packaging-extensions)
+
+## Install a VSIX
+
+There are two common ways to install the packaged extension:
+
+1. In VS Code, open the Extensions view, select the `...` menu, and choose `Install from VSIX...`.
+2. From the command line, run:
+   `code --install-extension keep-last-commit-message-0.0.1.vsix`
+
 ## Run locally
 
 1. Open this folder in VS Code.
